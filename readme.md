@@ -91,6 +91,10 @@ Requires registration + an installer with all their plugins
 - [Midside Matrix](https://goodhertz.co/midside-matrix)
 - [Loudness](https://goodhertz.com/loudness/)
 
+## Hannes Software
+
+- [Vocal Forge Community Edition](https://hannes-software.com/vocal-forge/) - Vocal effects rack with split-band de-essing and compression. All 16 modules and 28 factory presets are free. Unlimited custom presets require the paid edition.
+
 ## Ignite Amps
 
 _"At Ignite Amps, we decided to keep pace with technology, developing in-house highly detailed digital simulations of tube and solid-state electronic circuits."_
