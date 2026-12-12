@@ -265,6 +265,15 @@ _“In each of my effects there is a special technical design, workflow or conce
 
 - [https://varietyofsound.wordpress.com](https://varietyofsound.wordpress.com)
 
+## VD Audio
+
+[AU, VST3 and AAX for Mac; VST3 and AAX for Windows]
+
+Free plugins, no demo or time limit. The download opens after you leave an email address.
+
+- [VD Tube EQ](https://vd-audio-plugins.netlify.app/?src=fapl#free) - Circuit model of a classic 1950s passive tube program EQ: low shelf with boost and cut usable together on the same frequency, high peak with bandwidth, high-cut shelf, tube make-up stage and transformers.
+- [VD Mid Tube EQ](https://vd-audio-plugins.netlify.app/?src=fapl#free) - Three-band passive tube midrange EQ: low peak 200 Hz-1 kHz, dip 200 Hz-7 kHz, high peak 1.5-5 kHz.
+
 ## VladG
 
 [VST, AU]
