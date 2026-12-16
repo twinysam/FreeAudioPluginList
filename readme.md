@@ -54,6 +54,12 @@ _Bringing the classic sound of analog hardware into your DAW is what I love to d
 - [The Canary](https://blackroosteraudio.com/en/products/canary) - _"This plug-in let's you expand and recover some fundamental aspects of the drum signal that may have been lost during the recording process or which haven‘t been there in the first place."_
 - [Cypress TT-15](https://blackroosteraudio.com/en/products/cypress_tt-15) - _"Black Rooster Audio‘s guitar amp head emulation meticulously modeled after a very versatile, yet uniquely sounding low wattage amplifier"_
 
+## BLOK Audio
+
+[Requires a verified free account and BLOK Manager]
+
+- [BOINK](https://blokaudio.com/boink) - A tempo-synced stereo delay. Place balls on a court to set the timing and pan of each echo. VST3 on Windows 11 x64, AU and VST3 on macOS 13.5+ (Apple Silicon).
+
 ## Blue Cat Audio
 
 - [Blue Cat's Freeware Plug-ins Pack II](https://www.bluecataudio.com/Products/Bundle_FreewarePack/)
