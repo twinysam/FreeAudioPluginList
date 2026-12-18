@@ -74,6 +74,16 @@ _"Chowdhury DSP is a project created by Jatin Chowdhury with the intention of de
 - Chow Centaur - _"a digital emulation of the Klon Centaur guitar pedal."_
 - Chow Phaser - _"a digital phaser effect originally inspired by the Schulte Compact Phasing 'A'."_
 
+## Chroma Audio
+
+[VST3 and VST2 for Windows 64-bit]
+
+Free plugins, no registration required.
+
+- [Free VST3/VST2 Starter Pack](https://haidood.github.io/chroma-release/free-vst-plugins/) ([GitHub Release](https://github.com/haidood/chroma-release/releases/tag/v2026.12.27))
+- [ChromaWidener](https://haidood.github.io/chroma-release/plugins/chromawidener/) - Comb-free stereo widener with natural room depth, side air enhancement, mono-safe low-end anchor, and 32 presets.
+- [ChromaTransientShaper](https://haidood.github.io/chroma-release/plugins/chromatransientshaper/) - Drum and percussion transient shaper with responsive attack/sustain sculpting and a live dual-trace envelope scope.
+
 ## Denis Tihanov
 
 [VST]
