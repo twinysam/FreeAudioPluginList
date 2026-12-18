@@ -218,6 +218,17 @@ These installers WILL NOT work on modern operative systems (Windows 10, MacOS)
 
 - [Bitter](https://www.stillwellaudio.com/plugins/bitter/) - _"Bitter shows how many of the available bits are being used by the audio signal, reports clipping samples, and estimates when digital-to-analog conversion would cause inter-sample clips."_
 
+## Synapse Kits
+
+[VST3, CLAP for Windows; VST3, AU, CLAP for macOS] [Requires registration]
+
+- [SynapseKits Atmosphere](https://synapsekits.com/plugins/synapse-atmosphere) - _"Free dynamic exciter with Presence and Air knobs, Smooth de-harshing, Mid/Side, three harmonic flavors and Delta monitoring."_
+- [SynapseKits Bleed](https://synapsekits.com/plugins/synapse-bleed) - _"Free distortion for 808s, leads, vocals and drums with a Keep Lows control so the sub stays solid."_
+- [SynapseKits EQ](https://synapsekits.com/plugins/synapse-eq) - _"Free 7-band parametric EQ with per-band Mid/Side, dynamic bands, band Listen and linear-phase mode."_
+- [SynapseKits Reverb](https://synapsekits.com/plugins/synapse-reverb) - _"Algorithmic stereo reverb with modulated tails, early reflections, 3-band decay, ducking and freeze."_
+- [SynapseKits Stereo Imager](https://synapsekits.com/plugins/synapse-stereo-imager) - _"Free stereo imager with Width, Mid/Side, Mono Lows and a live vectorscope."_
+- [SynapseKits Tune](https://synapsekits.com/plugins/synapse-tune) - _"Free real-time vocal pitch correction with key detector, formant shift, MIDI notes and a low-latency recording mode."_
+
 ## TAL Software
 
 - [TAL-Chorus-LX](https://tal-software.com/products/tal-chorus-lx) - _"TAL-Chorus-LX is a 1:1 standalone version of the chorus implemented in TAL-U-NO-LX."_
